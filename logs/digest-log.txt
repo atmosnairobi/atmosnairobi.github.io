@@ -142,3 +142,4 @@
 2026-12-03 03:21Z POSTED (10 stations) at://did:plc:j6jcymugaqhlp2h7t5nzshsz/app.bsky.feed.post/3n3qczuvgqh2b :: Nairobi air today: PM2.5 averages 17 ug/m3 across 10 stations, 1.1x the WHO daily guideline. Highest: -1.31,36.91 (29). Lowest: -1.27,36.68 (6). Sensitive groups: take it easy outdoors. Data: AirQo
 2026-12-04 04:55Z POSTED (9 stations) at://did:plc:j6jcymugaqhlp2h7t5nzshsz/app.bsky.feed.post/3n3syrwrhuj2s :: Nairobi air today: PM2.5 averages 21 ug/m3 across 9 stations, 1.4x the WHO daily guideline. Highest: -1.26,37.09 (45). Lowest: Cheleta Runda (2). Sensitive groups: take it easy outdoors. Data: AirQo
 2026-12-05 12:50Z POSTED (14 stations) at://did:plc:j6jcymugaqhlp2h7t5nzshsz/app.bsky.feed.post/3n3wds6kosl2b :: Nairobi air today: PM2.5 averages 17 ug/m3 across 14 stations, 1.2x the WHO daily guideline. Highest: CBD (37). Lowest: Cheleta Runda (5). Sensitive groups: take it easy outdoors. Data: AirQo
+2026-12-06 12:48Z SKIPPED: too few stations (4)
